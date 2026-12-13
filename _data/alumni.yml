@@ -1,168 +1,220 @@
-- name: <a href="https://nsl.usc.edu/people/rajrup-ghosh/">Rajrup Ghosh</a>
+- name: Rajrup Ghosh
+  url: /people/rajrup-ghosh/
   role: Postdoctoral Researcher at Rice University
 
-- name: <a href="https://christina-shin.github.io">Christina Shin</a>
+- name: Christina Shin
+  url: https://christina-shin.github.io
   role: Software Engineer at Google
 
-- name: <a href="https://item084.github.io/">Yuan Yao</a>
+- name: Yuan Yao
+  url: https://item084.github.io/
   role: Backend Engineer at Flexcompute
 
-- name: <a href="https://poorianamyar.github.io/">Pooria Namyar</a>
+- name: Pooria Namyar
+  url: https://poorianamyar.github.io/
   role: Senior Researcher at Microsoft Research
   
-- name: <a href="https://fxdawnn.github.io/">Xiao Fu<a/>
+- name: Xiao Fu
+  url: https://fxdawnn.github.io/
   role: Research Scientist at Meta
 
-- name: <a href="https://www.oscarpang.com/">Weiwu Pang</a>
+- name: Weiwu Pang
+  url: https://www.oscarpang.com/
   role: Software Engineer at Google Cloud NetInfra
 
-- name: <a href="https://www.jianfengwang.com">Jianfeng Wang</a>
+- name: Jianfeng Wang
+  url: https://www.jianfengwang.com
   role: Software Engineer at Oracle
 
-- name: <a href="https://www.linkedin.com/in/yu-chuan-yen-789b2b76/">Yu-Chuan (Jane) Yen</a>
+- name: Yu-Chuan (Jane) Yen
+  url: https://www.linkedin.com/in/yu-chuan-yen-789b2b76/
   role: Software Engineer at Google Cloud NetInfra
 
-- name: <a href="https://fawadahm.github.io/">Fawad Ahmad</a>
+- name: Fawad Ahmad
+  url: https://fawadahm.github.io/
   role: Assistant Professor at Rochester Institute of Technology
 
-- name: <a href="https://www.sarah-cooney.com/">Sarah Cooney<a/>
+- name: Sarah Cooney
+  url: https://www.sarah-cooney.com/
   role: Assistant Professor at Villanova University
 
-- name: <a href="https://nsl.usc.edu/people/mingyang-zhang/">Mingyang Zhang<a/>
+- name: Mingyang Zhang
   role: Software Engineer at Google NetInfra
 
-- name: <a href="http://sugartom.com/">Yitao Hu</a>
+- name: Yitao Hu
+  url: http://sugartom.com/
   role: Assistant Professor at Tianjin University
 
-- name: <a href="https://vistec.ist/faculty-member/sucha">Sucha Supittayapornpong</a>
+- name: Sucha Supittayapornpong
+  url: https://vistec.ist/faculty-member/sucha
   role: Faculty at Vidyasirimedhi Institute of Science and Tecnology (VISTEC)
 
-- name: <a href="http://www.pradiptaghosh.com/">Pradipta Ghosh</a>
+- name: Pradipta Ghosh
+  url: http://www.pradiptaghosh.com/
   role: Optimization Research Scientist at Facebook
 
-- name: <a href="https://hangqiu.github.io">Hang Qiu</a>
+- name: Hang Qiu
+  url: https://hangqiu.github.io
   role: Assistant Professor at University of California, Riverside
 
-- name: <a href="https://nsl.usc.edu/people/xiaochen-liu/">Xiaochen Liu</a>
+- name: Xiaochen Liu
   role: Research Scientist at Facebook
 
-- name: <a href="https://nsl.usc.edu/people/zahaib-akhtar/">Zahaib Akhtar</a>
+- name: Zahaib Akhtar
   role: Software Engineer at Amazon Prime Video
 
-- name: <a href="https://www.microsoft.com/en-us/research/people/mcalder/">Matt Calder</a>
+- name: Matt Calder
+  url: https://www.microsoft.com/en-us/research/people/mcalder/
   role: Applied Scientist Lead at Microsoft
 
-- name: <a href="https://sites.google.com/view/haonanlu/home">Haonan Lu</a>
+- name: Haonan Lu
+  url: https://sites.google.com/view/haonanlu/home
   role: Assistant Professor at University at Buffalo
 
-- name: <a href="https://www.linkedin.com/in/kyriakoszarifis/">Kyriakos Zarifis</a>
+- name: Kyriakos Zarifis
+  url: https://www.linkedin.com/in/kyriakoszarifis/
   role: Research Scientist at Edgecast
 
-- name: <a href="https://nsl.usc.edu/people/ycchiu/">Yi-Ching Chiu</a>
+- name: Yi-Ching Chiu
   role: Software Engineer at Google
 
-- name: <a href="https://rmiao.github.io/">Rui Miao</a>
+- name: Rui Miao
+  url: https://rmiao.github.io/
   role: Network Engineer at Alibaba Research
 
-- name: <a href="https://www.linkedin.com/in/anisar93/">Aqib Nisar</a>
+- name: Aqib Nisar
+  url: https://www.linkedin.com/in/anisar93/
   role: Software Engineer at Google
 
-- name: <a href="https://www.cs.princeton.edu/~theanos/">Theano Stavrinos</a>
+- name: Theano Stavrinos
+  url: https://www.cs.princeton.edu/~theanos/
   role: PhD student at Princeton University
 
-- name: <a href="https://www.cs.princeton.edu/~chodsdon/">Christopher Hodsdon</a>
+- name: Christopher Hodsdon
+  url: https://www.cs.princeton.edu/~chodsdon/
   role: PhD student at Princeton University
 
-- name: <a href="https://khiemn.com/">Khiem Ngo</a>
+- name: Khiem Ngo
+  url: https://khiemn.com/
   role: Research Scientist at Facebook
 
-- name: <a href="https://www.linkedin.com/in/tobiasflach/">Tobias Flach</a>
+- name: Tobias Flach
+  url: https://www.linkedin.com/in/tobiasflach/
   role: Staff Software Engineer at Google
 
-- name: <a href="https://pedrosa.2y.net/">Luis Pedrosa</a>
+- name: Luis Pedrosa
+  url: https://pedrosa.2y.net/
   role: Assistant Professor at Instituto Superior Técnico / University of Lisbon
 
-- name: <a href="https://jiangyurong609.github.io/">Yurong Jiang</a>
+- name: Yurong Jiang
+  url: https://jiangyurong609.github.io/
   role: Staff Software Engineer at LinkedIn
 
-- name: <a href="https://www.linkedin.com/in/masoudmoshref/">Masoud Moshref</a>
+- name: Masoud Moshref
+  url: https://www.linkedin.com/in/masoudmoshref/
   role: Senior Software Engineer at Google
 
-- name: <a href="https://www.linkedin.com/in/mali6/">Mohsin Ali</a>
+- name: Mohsin Ali
+  url: https://www.linkedin.com/in/mali6/
   role: Solutions Engineering Manager at Facebook
 
-- name: <a href="https://www.omid.io/">Omid Alipourfard</a>
+- name: Omid Alipourfard
+  url: https://www.omid.io/
   role: PhD student at Harvard University
 
-- name: <a href="https://liyuliang001.github.io/">Yuliang Li</a>
+- name: Yuliang Li
+  url: https://liyuliang001.github.io/
   role: Software Engineer at Google 
 
-- name: <a href="https://www.linkedin.com/in/liu-xuemei-62aba12b/">Xuemei Liu</a>
+- name: Xuemei Liu
+  url: https://www.linkedin.com/in/liu-xuemei-62aba12b/
   role: Google Network Infrastructure team
 
-- name: <a href="http://www.research.att.com/people/Hao_Shuai/index.html?fbid=EhDcJtmG-e0">Shuai Hao</a>
+- name: Shuai Hao
+  url: http://www.research.att.com/people/Hao_Shuai/index.html?fbid=EhDcJtmG-e0
   role: AT&T Research Labs
 
-- name: <a href="https://www.linkedin.com/in/bin-liu-4555363a/">Bin Liu</a>
+- name: Bin Liu
+  url: https://www.linkedin.com/in/bin-liu-4555363a/
   role: Head Of Engineering at TikTok
 
-- name: <a href="https://www.linkedin.com/in/xing-xu-55631b8a/">Xing Xu</a>
+- name: Xing Xu
+  url: https://www.linkedin.com/in/xing-xu-55631b8a/
   role: Senior Software Engineer at Google 
 
-- name: <a href="https://www.linkedin.com/in/moo-ryong-ra-52936417/">Moo-Ryong Ra</a>
+- name: Moo-Ryong Ra
+  url: https://www.linkedin.com/in/moo-ryong-ra-52936417/
   role: Software Development Engineer at Amazon
 
-- name: <a href="https://www.linkedin.com/in/abhishek-sharma-76b84729/">Abhishek Sharma</a>
+- name: Abhishek Sharma
+  url: https://www.linkedin.com/in/abhishek-sharma-76b84729/
   role: VP of Engineering at Rhombus Power Inc.
 
-- name: <a href="https://www.linkedin.com/in/nupur-kothari-b823975/">Nupur Kothari</a>
+- name: Nupur Kothari
+  url: https://www.linkedin.com/in/nupur-kothari-b823975/
   role: Engineering Manager at Google
 
-- name: <a href="https://www.linkedin.com/in/nilmish/">Nilesh Mishra</a>
+- name: Nilesh Mishra
+  url: https://www.linkedin.com/in/nilmish/
   role: Senior Manager Machine Learning Engineering at Reltio
 
-- name: <a href="http://cau.ac.kr/~jpaek/">Jeongyeup Paek</a>
+- name: Jeongyeup Paek
+  url: http://cau.ac.kr/~jpaek/
   role: Associate Professor at Chung-Ang University
 
-- name: <a href="https://www.linkedin.com/in/kiyoungjang/">Ki Young Jang</a>
+- name: Ki Young Jang
+  url: https://www.linkedin.com/in/kiyoungjang/
   role: Staff Software Engineer at Airbnb
 
-- name: <a href="https://joongheon.github.io/">Joongheon Kim</a>
+- name: Joongheon Kim
+  url: https://joongheon.github.io/
   role: Associate Professor at Korea University
 
-- name: <a href="https://homepages.dcc.ufmg.br/~mmvieira/">Marcos Vieira</a>
+- name: Marcos Vieira
+  url: https://homepages.dcc.ufmg.br/~mmvieira/
   role: Professor at Federal University of Minas Gerais
 
-- name: <a href="http://www2.cs.uh.edu/~gnawali/">Omprakash Gnawali</a>
+- name: Omprakash Gnawali
+  url: http://www2.cs.uh.edu/~gnawali/
   role: Associate Professor at University of Houston
 
-- name: <a href="https://www.linkedin.com/in/sumitrangwala/">Sumit Rangwala</a>
+- name: Sumit Rangwala
+  url: https://www.linkedin.com/in/sumitrangwala/
   role: Senior Staff Software Engineer at LinkedIn
 
-- name: <a href="https://www.linkedin.com/in/fang-bian-16b94021/">Fang Bian</a>
+- name: Fang Bian
+  url: https://www.linkedin.com/in/fang-bian-16b94021/
   role: Individual Contributor at Apple
 
-- name: <a href="https://www.microsoft.com/en-us/research/people/krchinta/">Krishna Chintalapudi</a>
+- name: Krishna Chintalapudi
+  url: https://www.microsoft.com/en-us/research/people/krchinta/
   role: Principal Researcher at Microsoft Research
 
-- name: <a href="https://www.linkedin.com/in/chalermek-intanagonwiwat-11374733/">Chalermek Intanagonwiwat</a>
+- name: Chalermek Intanagonwiwat
+  url: https://www.linkedin.com/in/chalermek-intanagonwiwat-11374733/
   role: Software Engineer at Arista Networks
 
-- name: <a href="https://www.linkedin.com/in/pavlinradoslavov/">Pavlin Radoslavov</a>
+- name: Pavlin Radoslavov
+  url: https://www.linkedin.com/in/pavlinradoslavov/
   role: Senior Software Engineer at Google
 
-- name: <a href="https://www.linkedin.com/in/anoopkreddy/">Anoop Reddy</a>
+- name: Anoop Reddy
+  url: https://www.linkedin.com/in/anoopkreddy/
   role: Senior Director of Engineering at Nutanix
 
-- name: <a href="https://www.linkedin.com/in/hongsuda-tangmunarunkit-190a5655/">Hongsuda Tangmunarunkit</a>
+- name: Hongsuda Tangmunarunkit
+  url: https://www.linkedin.com/in/hongsuda-tangmunarunkit-190a5655/
   role: Computer Scientist at USC/ISI
 
-- name: <a href="https://www.linkedin.com/in/haobo-yu-44925a2/">Haobo Yu</a>
+- name: Haobo Yu
+  url: https://www.linkedin.com/in/haobo-yu-44925a2/
   role: Engineer at Lightpole
 
-- name: <a href="https://www.linkedin.com/in/jerry-zhao-91463410/">Jerry Zhao</a>
+- name: Jerry Zhao
+  url: https://www.linkedin.com/in/jerry-zhao-91463410/
   role: Senior Staff Engineer at Google
 
-- name: <a href="https://usc-nsl.github.io/people/sulagna-mukherjee/">Sulagna Mukherjee</a>
+- name: Sulagna Mukherjee
+  url: /people/sulagna-mukherjee/
   role: Former PhD student at USC NSL
 

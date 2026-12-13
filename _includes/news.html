@@ -1,16 +1,7 @@
-
-<div class="well">
-    <h3>News</h3>
-
-    {% for article in site.data.news limit:9 %}
-    <p>
-        {{ article.date }}<br/>
-        {{ article.headline }}
-    </p>
-    {% endfor %}
-
-    <h4>
-        <a href="{{ site.url }}{{ site.baseurl }}/allnews.html">... see all News</a>
-    </h4>
-
-</div>
+{% assign count = include.limit | default: site.data.news.size %}
+{% for item in site.data.news limit:count %}
+  <article>
+    <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%d %b %Y" }}</time>
+    {{ item.headline | markdownify }}
+  </article>
+{% endfor %}

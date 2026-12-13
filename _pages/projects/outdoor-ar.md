@@ -1,12 +1,10 @@
 ---
-title: "NSL - Research"
+title: "Towards Pervasive Outdoor Augmented Reality"
 layout: textlay
 excerpt: "NSL -- Research"
 sitemap: false
 permalink: /projects/pervasive-outdoor-ar/
 ---
-
-# Towards Pervasive Outdoor Augmented Reality #
 
 Augmented Reality (AR) applications place virtual content, such as markers, avatars, images or videos, in users’ view of their surroundings. Users of outdoor AR applications can use these outdoors while walking, riding a bike, or driving in a vehicle to, for example, navigate dense environments safely. Today’s AR frameworks lack comprehensive support for developing outdoor AR applications. This project will produce a suite of techniques that will enable advanced AR applications, especially those that permit multiple users to interact with virtual objects in the environment, and deliver continuously updated views in near real-time of moving objects in the environment. 
 

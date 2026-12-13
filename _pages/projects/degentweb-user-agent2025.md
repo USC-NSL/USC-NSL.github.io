@@ -1,12 +1,10 @@
 ---
-title: "DeGenTWeb User-Agent Notice | NSL Lab - Research"
+title: "DeGenTWeb: Detect Generated Text on the Web"
 layout: textlay
 excerpt: "Detect Generated Text on the Web"
 sitemap: false
 permalink: /projects/degentweb-user-agent2025/
 ---
-
-# DeGenTWeb: Detect Generated Text on the Web
 
 You might be accessing this page because you received requests which
 included the link to this page in the `user-agent`.

@@ -39,7 +39,7 @@ faculty:
 
   - name: Harsha V. Madhyastha
     lastname: Madhyastha
-    photo: Harsha/harsha.jpg
+    photo: web/Harsha.jpg
     info: Professor
     education:
       - M.S. and Ph.D. from the University of Washington
@@ -69,18 +69,19 @@ current-students:
       - Seo Jin Park
     social:
 
-  - name: <a href="https://usc-nsl.github.io/people/arvin-ghavidel/">Arvin Ghavidel</a>
+  - name: Arvin Ghavidel
     photo: Default/bio-photo.jpg
     info: PhD Student
     start: Jan 2023
     advisor:
       - Ramesh Govindan
     social:
+      website: /people/arvin-ghavidel/
       email: aghavide@usc.edu
 
-  - name: <a href="https://usc-nsl.github.io/people/chunyu-xia/">Chunyu Xia</a>
+  - name: Chunyu Xia
     lastname: Xia
-    photo: Chunyu/chunyu.jpg
+    photo: web/Chunyu.jpg
     info: PhD Student
     start: July 2022
     advisor:
@@ -91,7 +92,7 @@ current-students:
     social:
       linkedin: https://www.linkedin.com/in/chunyu-xia-79ba91243/
       github: https://github.com/chunyuxia
-      website: https://usc-nsl.github.io/people/chunyu-xia/
+      website: /people/chunyu-xia/
       email: chunyuxi@usc.edu
 
   - name: Yibo Yan
@@ -111,9 +112,9 @@ current-students:
       email: yiboyan@usc.edu
       github: https://github.com/totoroyyb
 
-  - name: <a href="https://usc-nsl.github.io/people/haodong-wang/">Haodong Wang</a>
+  - name: Haodong Wang
     lastname: Wang
-    photo: Haodong/haodong-cover.jpg
+    photo: web/Haodong.jpg
     info: PhD Student
     start: Aug 2023
     email: haodongw@usc.edu
@@ -124,13 +125,13 @@ current-students:
       - M.S. from the University of Chicago
       - B.S. from Peking University
     social:
-      website: https://usc-nsl.github.io/people/haodong-wang/
+      website: /people/haodong-wang/
       email: haodongw@usc.edu
       github: https://github.com/Daaohame
 
-  - name: <a href="https://sichanghe.github.io/">Sichang He (Steven)</a>
+  - name: Sichang He (Steven)
     lastname: He
-    photo: sichanghe/side-portrait-luhu-fixed-bw-square.jpg
+    photo: web/sichanghe.jpg
     info: PhD Student
     advisor:
       - Harsha V. Madhyastha
@@ -140,9 +141,9 @@ current-students:
       email: sichangh@usc.edu
       github: https://github.com/SichangHe
 
-  - name: <a href="https://yizhuoliang.github.io/">Yizhuo Liang (Coulson)</a>
+  - name: Yizhuo Liang (Coulson)
     lastname: Liang
-    photo: Coulson/coulson.png
+    photo: web/Coulson.jpg
     info: PhD Student
     advisor:
       - Seo Jin Park
@@ -150,9 +151,9 @@ current-students:
       website: https://yizhuoliang.github.io/
       email: yizhuoli@usc.edu
       github: https://github.com/yizhuoliang
-  - name: <a href="https://zihaofeng.com/">Zihao Feng</a>
+  - name: Zihao Feng
     lastname: Feng
-    photo: Zihao/zihao.jpg
+    photo: web/Zihao.jpg
     info: PhD Student
     advisor:
       - Ramesh Govindan
@@ -163,14 +164,14 @@ current-students:
       linkedin: https://www.linkedin.com/in/zihaofeng2001/
       google-scholar: https://scholar.google.com/citations?user=vNF1jiUAAAAJ&hl=en
 
-  - name: <a href="https://usc-nsl.github.io/people/mahdi-alizadeh/">Mahdi Alizadeh</a>
+  - name: Mahdi Alizadeh
     lastname: Alizadeh
     photo: Mahdi/aliz.jpg
     info: PhD Student
     advisor:
       - Ramesh Govindan
     social:
-      website: https://usc-nsl.github.io/people/mahdi-alizadeh/
+      website: /people/mahdi-alizadeh/
       email: malizade@usc.edu
       github: https://github.com/alizmhdi
       linkedin: https://www.linkedin.com/in/mahdi-alizade-8680a0204/
@@ -203,5 +204,5 @@ visitor:
   #   social:
   #     google-scholar: http://scholar.google.com/citations?user=oTAOFAYAAAAJ
   #     linkedin: http://www.linkedin.com/in/jeongyeuppaek
-  #     website: https://usc-nsl.github.io/people/jeongyeup-paek/
+  #     website: /people/jeongyeup-paek/
   #     email: jpaek@usc.edu

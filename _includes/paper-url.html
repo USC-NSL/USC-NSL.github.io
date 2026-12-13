@@ -1,0 +1,11 @@
+{%- if entry.url -%}
+  {{ entry.url }}
+{%- elsif entry.doi contains '://' -%}
+  {{ entry.doi }}
+{%- elsif entry.doi -%}
+  https://doi.org/{{ entry.doi }}
+{%- elsif entry.arxiv -%}
+  https://arxiv.org/abs/{{ entry.arxiv }}
+{%- else -%}
+  {{ '/publications/' | relative_url }}#{{ entry.key }}
+{%- endif -%}

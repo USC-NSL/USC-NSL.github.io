@@ -10,3 +10,4 @@ Gemfile.lock
 vendor
 *workspace
 .DS_Store
+/_design/

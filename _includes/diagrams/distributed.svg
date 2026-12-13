@@ -1,0 +1,23 @@
+<svg viewBox="0 0 240 130" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Four process timelines, with the causal path of a request in cardinal. -->
+  <path d="M8 14H232M8 48H232M8 82H232M8 116H232"/>
+  <path class="accent" d="M30 48 64 14H106L140 48H210M30 48 54 82H78L112 116H152L176 82 210 48"/>
+  <g fill="white" stroke-width="2">
+    <circle cx="64" cy="14" r="5"/>
+    <circle cx="106" cy="14" r="5"/>
+    <circle cx="140" cy="48" r="5"/>
+    <circle cx="54" cy="82" r="5"/>
+    <circle cx="78" cy="82" r="5"/>
+    <circle cx="176" cy="82" r="5"/>
+    <circle cx="112" cy="116" r="5"/>
+    <circle cx="152" cy="116" r="5"/>
+  </g>
+  <g stroke="var(--cardinal)" fill="white" stroke-width="2.5">
+    <circle cx="30" cy="48" r="8"/>
+    <circle cx="210" cy="48" r="8"/>
+  </g>
+  <g fill="var(--cardinal)" stroke="none">
+    <circle cx="30" cy="48" r="4"/>
+    <circle cx="210" cy="48" r="4"/>
+  </g>
+</svg>

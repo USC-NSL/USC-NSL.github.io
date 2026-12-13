@@ -4,57 +4,60 @@ This is the website of the Networked Systems Laboratory (NSL) at the University 
 
 We thank [Allan lab](http://www.allanlab.org/aboutwebsite.html) for the template.
 
-## Installation
+## Local preview and review
 
-- Install Jekyll: [Jekyll for Ubuntu, MacOS, Windows](https://jekyllrb.com/docs/installation/)
-- `bundler install`
-- `bundler exec jekyll build` - Website will be built
-- `bundler exec jekyll serve` - Website will be served on localhost:4000
+Use Ruby 3.3 to match CI. Install [Jekyll prerequisites](https://jekyllrb.com/docs/installation/) and Bundler, then run these commands from the repository root.
 
-## Steps to update the website
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-- `git clone https://github.com/USC-NSL/USC-NSL.github.io.git`
-- `cd USC-NSL.github.io`
-- `git checkout -b main` -> Branch containing the website source code.
-- Make changes only to the main branch and commit. An automated worflow deploys the website from main branch to the gh-pages branch.
+Preview at [localhost:4000](http://localhost:4000/). Restart the server after changing `_config.yml`. Keep local design experiments in `_design/` and leave generated files in `_site/` out of commits.
 
-## A note on bibliography entries
+Run `bin/cibuild` before committing. It builds the site and checks local links and assets, headings, IDs, news counts, homepage selections and research paper references.
 
-Our website uses jekyll/scholar. To have a publication show up on our pubs page, all you need to do is to add your bib entry to `_bibliography/papers.bib`. Then, when you push your changed, github will automatically populate the pubs page.
+Work on a branch and open a pull request against `main`. GitHub Actions checks the build for pull requests and publishes changes from `main` to `gh-pages`.
 
-When you add a bib entry, you can use the following fields that have special meaning:
+## Editing the site
 
-- `abbr` adds a badge to the publication. For example, `abbr = {NSDI}` will add an NSDI badge to the pub.
-- `code` is a link to a github repository containing code released associated with the paper. If this entry is present, then a "code" button appears under the paper's entry.
-- `slides` is similar to `code`.
-- setting `bibtex_show` to 1 will add a `bib` button, which, when clicked, will reveal the bib entry.
-- `selected = {yes}` will add your paper to `Selected Recent Publications` section in NSL homepage. **Note:** Only 5 papers can be added to this section. Currently, 5 papers in order from the top of `_bibliography/papers.bib` with `selected = {yes}` will appear. 
+| Change | Source |
+| --- | --- |
+| Lab name, founding year, navigation, address and map | `_data/lab.yml` |
+| Homepage section titles, selected papers, news count and banner duration in seconds | `_pages/home.md` |
+| Research summaries, topic descriptions and related papers | `_pages/research/*.md` |
+| People section labels and introductory text | `_pages/team.md` |
+| Faculty, students and visitors | `_data/team.yml` |
+| Alumni names, URLs and current roles | `_data/alumni.yml` |
+| News | `_data/news.yml`, newest first. Use a quoted Markdown string for each headline. |
+| Publications | `_bibliography/papers.bib` |
+| Existing project descriptions | `_pages/projects/*.md` |
 
-Check `_layouts/bib.html` to see how the fields are configured.
+### Research and publications
 
-## Add/Update personal page
+The homepage and research pages share the same Markdown front matter. Edit an area's `description` for the summary, `order` for its position, and `topics` for the detailed page. Keep the permalink and pattern stable when reordering. The four drawing patterns are `networking`, `systems`, `distributed` and `mobile`.
 
-### Create a new page
+Each topic references the keys of existing entries in `papers.bib`. For example, a topic in the networking file looks like this.
 
-We have a sample one page template for personal webpage at `_layouts/personal.html`. Example page that follows the template is located at `_pages/people/rajrup.md`. You can make a copy of this page and update the contents from your old page.
+```yaml
+  - title: Routing and traffic engineering
+    description: How should a network divide traffic among paths as demand changes?
+    papers: [OnlineTE, Chitavisu23a]
+```
 
-Steps to update your personal page:
+In `_pages/home.md`, list BibTeX keys under `selected_papers` in display order. Add or remove keys to change the number of featured papers. Set `news_limit` to control how many entries appear from the top of `_data/news.yml`.
 
-- Create a page under `_pages/people/` with your preferred name say `foo.md`. Add/update the `title`, `permalink` and `excerpt` fields, while the other fields `layout` and `sitemap` should have values `personal` and `false`, respectively.
-- Create a copy of contents under `_data/people/`. Example contents are located at `_data/people/rajrup.yml`. Note that the name of this file should be the same as the name of the page, e.g. `foo.md` should have `foo.yml` as its contents.
-- Jekyll uses `liquid` style for templating. You can use liquid tags to add/update the contents of the page as `rajrup.md` does.
-- Create a `.bib` file for publications under `_bibliography/people/`. An example `.bib` file is located at `_bibliography/people/rajrup.bib`. If your bib file is named `foo.bib`, then update the code to generate the bibliography as `{% bibliography -f people/foo%}`. You should find the use of this command at the end of `_pages/people/rajrup.md`.
-- Update the link to your page in `_data/team.yml`. For example, if your `permalink` is `/people/foo/`, then update the link to your page as `current-students.<your_name>.social.website = https://usc-nsl.github.io/people/foo/`.
-- You can also add redirections to your personal page. This is very helpful when migrating from our old website to preserve same old url pointing to your new page. For example, if your personal page is `/people/foo-bar/` and you want `/people/foo/` and `/people/bar/` should redirect to `/people/foo-bar/`, you can add `redirect_from` at the top of `foo.md` with the value `/people/foo/` and `/people/bar/`. Check out redirections in `_pages/people/fawad.md` and `_pages/people/ramesh.md`.
+Jekyll Scholar generates the year headings and paper details. Use `abbr` for a short venue name and `url`, `doi` or `arxiv` for a paper link. Optional fields include `code`, `slides`, `abstract` and `bibtex_show`.
 
-### Add link to existing website
+### People and personal pages
 
-If you have your own website, you can provide the link in `_data/team.yml` file under `current-students.<your_name>.social.website`.
+Use a plain name and `social.website` in the team file. The URL may be external or a local path such as `/people/chunyu-xia/`. Photos are relative to `images/teampic/`. Use a small web copy, ideally around 640 pixels across. Omit the photo to use initials. Alumni entries use `name`, `role` and an optional `url`. The directory displays alumni as text only.
 
-## Add/Update project page
+To add a profile, copy `_pages/people/chunyu.md` and its matching `_data/people/chunyu.yml`. Set the page's `member` to the new YAML filename without the extension. Edit the biography and experience in Markdown, and keep contact details, education and awards in YAML. Set `papers: true` only when there is a matching `_bibliography/people/<member>.bib`. Set `alumnus: true` to link back to the alumni section. External profiles can use `redirect_to` as in `_pages/people/ramesh.md`.
 
-We have created project pages for 2 current projects located at `_pages/projects/`. You can make a copy of these pages and update the contents for your projects.
-The project pages will have url as `https://nsl.usc.edu/projects/<project_name>/`.
+### Design files
+
+Shared markup lives in `_layouts/` and `_includes/`. The stylesheet is `css/main.scss`. Jekyll builds a complete HTML document at every URL. For internal navigation, `js/navigation.js` keeps the header and footer mounted and swaps the main content. Keep page-specific markup inside the main element and initialize interactive components in the navigation module. The homepage animation lives in `js/banner.js`, and static research diagrams live in `_includes/diagrams/`.
 
 ## Contact
 

@@ -1,12 +1,10 @@
 ---
-title: "NSL Lab - Research"
+title: "Vehicular Sensing"
 layout: textlay
 excerpt: "NSL Lab -- Research"
 sitemap: false
 permalink: /projects/vehicular-sensing/
 ---
-
-# Vehicular Sensing
 
 Vehicles today have several hundred sensors that are used to monitor vehicular subsystems. Such monitoring can track the health of these subsystems and can also be used to control vehicular behavior. In this project, funded by the National Science Foundation and General Motors, we explored ways in which these sensors could be used to improve vehicular safety, comfort, and performance. Many of the sensors can be accessed through a diagnostic interface using proprietary protocols, so to conduct our research, we partnered with a major car company to obtain access to these sensors.
 

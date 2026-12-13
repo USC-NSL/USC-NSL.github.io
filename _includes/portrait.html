@@ -1,0 +1,6 @@
+{% if include.person.photo and include.person.photo != 'Default/bio-photo.jpg' %}
+  <img class="portrait" alt="" loading="{{ include.loading | default: 'lazy' }}" src="{{ include.person.photo | prepend: '/images/teampic/' | relative_url }}">
+{% else %}
+  {% assign words = include.person.name | split: ' ' %}
+  <span class="portrait monogram" aria-hidden="true">{{ words.first | slice: 0 }}{{ words.last | slice: 0 }}</span>
+{% endif %}

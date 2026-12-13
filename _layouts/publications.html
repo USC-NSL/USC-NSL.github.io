@@ -1,6 +1,15 @@
 ---
 layout: default
 ---
-<div id="publications" class="col-sm-12">
-  {{ content }}
-</div>
+<section class="inside publications">
+  <h1 class="visually-hidden">{{ page.title }}</h1>
+  <nav class="publication-nav" aria-label="Publication archive">
+    <div class="year-picker" hidden>
+      <select aria-label="{{ page.year_prompt }}">
+        <option value="" disabled selected>{{ page.year_prompt }}</option>
+      </select>
+    </div>
+    {{ content }}
+  </nav>
+  {% bibliography -f papers --group_by year --group_order descending %}
+</section>

@@ -1,56 +1,25 @@
 ---
-title: "NSL Lab - Mahdi"
+title: "Mahdi Alizadeh"
 layout: personal
 permalink: /people/mahdi-alizadeh/
 sitemap: false
-excerpt: "Personal website of Mahdi"
+member: mahdi
 ---
-{%- assign data = site.data.people -%}
-{%- assign member = data.mahdi -%}
-
-<div class="row">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="22%" style="float: left" />
-  <h1>{{ member.name }}</h1>
-  <i style="font-size:20px">{{ member.info }}</i><br>
-
-  {% if member.website %}<a href="{{ member.website }}" target="_blank"><i class="fa fa-home fa-3x"></i></a> {% endif %}
-  {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-3x"></i></a> {% endif %}
-  <!-- {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-3x"></i></a> {% endif %} -->
-  <!-- {% if member.cv %} <a href="{{ site.url }}{{ site.baseurl }}/files/{{ member.cv }}" target="_blank"><i class="ai ai-cv-square ai-3x"></i></a> {% endif %} -->
-  {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-3x"></i></a> {% endif %}
-  {% if member.linkedin %} <a href="{{ member.linkedin }}" target="_blank"><i class="fa fa-linkedin-square fa-3x"></i></a> {% endif %}
-  <!-- {% if member.twitter %} <a href="{{ member.twitter }}" target="_blank"><i class="fa fa-twitter-square fa-3x"></i></a> {% endif %} -->
-  <!-- {% if member.researchgate %} <a href="{{ member.researchgate }}" target="_blank"><i class="ai ai-researchgate-square ai-3x"></i></a> {% endif %} -->
-  <ul style="overflow: hidden">
-
-  {% for education in member.education %}
-	<li> {{ education }} </li>
-  {% endfor %}
-
-  </ul>
-</div>
-
 
 ## Sketch
 
-I am a Ph.D. student in the <a href="https://cs.usc.edu/" data-type="URL" data-id="https://cs.usc.edu/">CS department</a> at the <a href="https://www.usc.edu/">University of Southern California</a>. I am currently a member of <a href="https://nsl.usc.edu/">Networked Systems Lab</a> and very fortunate to be advised by <a href="https://govindan.usc.edu/">Prof. Ramesh Govindan</a>.
-Before joining USC, I completed my B.Sc. in <a href="http://ce.sharif.edu/~web/en/">Computer Engineering</a> at the <a href="http://www.en.sharif.edu/">Sharif University of Technology</a> in 2025.
-
+I am a Ph.D. student in the [CS department](https://cs.usc.edu/) at the [University of Southern California](https://www.usc.edu/). I am currently a member of [Networked Systems Lab](https://nsl.usc.edu/) and very fortunate to be advised by [Prof. Ramesh Govindan](https://govindan.usc.edu/). Before joining USC, I completed my B.Sc. in [Computer Engineering](http://ce.sharif.edu/~web/en/) at the [Sharif University of Technology](http://www.en.sharif.edu/) in 2025.
 
 ## Work Experience
 
-<p><em>Graduate Research Assistant</em> (Aug 2025 - present) <br>University of Southern California, Los Angeles</p>
-<p><em>Software Engineer</em> (Dec 2023 - Aug 2025) <br>Cafe Bazaar, Tehran</p>
-<p><em>Research Intern</em> (Jul 2023 - Dec 2023) <br>MPI SWS, Saarbrücken</p>
-<p><em>DevOps Engineer</em> (Jul 2022 - Nov 2023) <br>Tapsi, Tehran, Tehran</p>
+*Graduate Research Assistant* (Aug 2025 - present)\
+University of Southern California, Los Angeles
 
-{% if member.awards %}
-## Awards
-{% endif %}
+*Software Engineer* (Dec 2023 - Aug 2025)\
+Cafe Bazaar, Tehran
 
-{% for award in member.awards %}
-<ul style="overflow: hidden">
-<li> {{ award }} </li>
-</ul>
-{% endfor %}
+*Research Intern* (Jul 2023 - Dec 2023)\
+MPI SWS, Saarbrücken
 
+*DevOps Engineer* (Jul 2022 - Nov 2023)\
+Tapsi, Tehran, Tehran

@@ -14,3 +14,4 @@ end
 gem 'webrick', '~> 1.9'
 gem 'csv', '~> 3.3'
 gem 'observer', '~> 0.1'
+gem 'bigdecimal', require: false if RUBY_VERSION >= '3.4'

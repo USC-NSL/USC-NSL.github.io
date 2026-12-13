@@ -1,6 +1,14 @@
 ---
 layout: default
 ---
-<div id="textid" class="col-sm-12">
-  {{ content }}
-</div>
+{% if page.url contains '/projects/' %}
+  <div class="program detail">
+    <div class="lead">
+      <a class="back-link" href="{{ '/' | relative_url }}">Back to research</a>
+      <h1>{{ page.title }}</h1>
+    </div>
+    <div class="prose">{{ content }}</div>
+  </div>
+{% else %}
+  <div class="inside prose">{{ content }}</div>
+{% endif %}

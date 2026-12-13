@@ -1,0 +1,18 @@
+name: Networked Systems Lab
+university: USC
+founded: 2002
+department: USC Viterbi · Department of Computer Science
+department_url: https://www.cs.usc.edu/
+address: Ginsburg Hall, 1031 Downey Way, Los Angeles, CA 90089
+map_url: https://maps.app.goo.gl/Lewwi39ERreKH5NEA
+related_paper: Related paper
+related_papers: Related papers
+navigation:
+  - label: Research
+    url: /
+  - label: People
+    url: /people/
+  - label: Publications
+    url: /publications/
+  - label: News
+    url: /news/

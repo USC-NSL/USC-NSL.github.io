@@ -19,6 +19,7 @@ include:
 
 # Repo files that must not be published on the site.
 exclude:
+  - _pages/samples/
   - README.md
   - bin/
   - package-lock.json

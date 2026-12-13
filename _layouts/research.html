@@ -1,6 +1,37 @@
 ---
 layout: default
 ---
-<div id="research" class="col-sm-12">
-  {{ content }}
+{% assign areas = site.pages | where: "layout", "research" | sort: "order" %}
+<nav class="directory" aria-label="Research areas">
+  <a class="back-link back-research" href="{{ '/' | relative_url }}"><span>Back<span> to all research</span></span></a>
+  <div>
+    {% for area in areas %}
+      <a href="{{ area.url | relative_url }}"{% if page.url == area.url %} aria-current="page"{% endif %}>{{ area.title | escape }}<span class="marker" aria-hidden="true"></span></a>
+    {% endfor %}
+  </div>
+</nav>
+<div class="program">
+  <div class="lead">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="area-summary">{{ page.description }}</p>
+    {% include diagrams/{{ page.pattern }}.svg %}
+  </div>
+  <div>
+    {{ content }}
+    {% for topic in page.topics %}
+      <section class="topic">
+        <h2>{{ topic.title }}</h2>
+        {{ topic.description | markdownify }}
+        {% if topic.papers.size > 0 %}
+          <div class="topic-papers">
+            <h3>{% if topic.papers.size == 1 %}{{ site.data.lab.related_paper }}{% else %}{{ site.data.lab.related_papers }}{% endif %}</h3>
+            {% for paper in topic.papers %}
+              {% bibliography -f papers -q @*[key={{paper}}] -T work %}
+            {% endfor %}
+          </div>
+        {% endif %}
+      </section>
+    {% endfor %}
+    <a class="ref" href="{{ '/publications/' | relative_url }}">Full publication archive</a>
+  </div>
 </div>
