@@ -24,7 +24,7 @@ excerpt: "Personal website of Rajrup"
   <ul style="overflow: hidden">
 
   {% for education in member.education %}
-	<li> {{ education }} </li>
+ <li> {{ education }} </li>
   {% endfor %}
 
   </ul>
@@ -38,7 +38,7 @@ excerpt: "Personal website of Rajrup"
 
 <p>Prior to joining USC, I completed my Masters in Computational Science at the <a href="http://cds.iisc.ac.in">Department of Computational and Data Sciences (CDS)</a>, <a href="https://www.iisc.ac.in">Indian Institute of Science (IISc), Bangalore</a>. I was advised by <a href="http://cds.iisc.ac.in/faculty/simmhan">Prof. Yogesh Simmhan</a> at <a href="https://dream-lab.in/">DREAM:Lab</a>.</p>
 
-<p style="font-size: 1.4em; background-color: #ffebcd;"><b>Looking for a Postdoctoral/Industry position starting Summer 2026. Please reach out if I seem fit!</b></p>
+<!-- <p style="font-size: 1.4em; background-color: #ffebcd;"><b>Looking for a Postdoctoral/Industry position starting Summer 2026. Please reach out if I seem fit!</b></p> -->
 
 ## Work Experience
 
@@ -58,7 +58,6 @@ Mentors: <a title="Krishna's Website" href="https://www.microsoft.com/en-us/rese
 Microsoft Research, Redmond, Washington.<br>
 Mentor: <a title="Krishna's Website" href="https://www.microsoft.com/en-us/research/people/krchinta/">Krishna Chintalapudi</a><br>
 </p>
-
 
 <p>
 <em>Lead Engineer (Research) (July 2017 - July 2019)</em><br>
@@ -81,7 +80,9 @@ Samsung R&D Institute India, Bangalore.<br>
 </p>
 
 {% if member.awards %}
+
 ## Awards
+
 {% endif %}
 
 {% for award in member.awards %}
