@@ -16,7 +16,7 @@ Prior to joining USC, I completed my Masters in Computational Science at the [De
 
 ## Work Experience
 
-*Graduate Research Assistant (Aug 2019 - May 2026 (Exp.))*\
+*Graduate Research Assistant (Aug 2019 - Aug 2026)*\
 Department of Computer Science, University of Southern California.
 
 *Research Intern (May 2022 - Aug 2022)*\
