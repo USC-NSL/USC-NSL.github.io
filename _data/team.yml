@@ -185,6 +185,21 @@ current-students:
       - Seo Jin Park
     social:
 
+  - name: Ayush Pandey
+    lastname: Pandey
+    photo: web/Ayush.jpg
+    info: PhD Student
+    email: ayushpan@usc.edu
+    advisor:
+      - Harsha V. Madhyastha
+    education:
+      - B.S. from NYU Abu Dhabi
+    social:
+      website: https://www.pandeyyy.com/
+      email: ayushpan@usc.edu
+      google-scholar: https://scholar.google.com/citations?user=cmRf2iEAAAAJ
+      linkedin: https://www.linkedin.com/in/ayushpandeynp/
+
   
 
 visitor:
