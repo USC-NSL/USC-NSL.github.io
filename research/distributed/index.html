@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distributed Systems · USC NSL</title>
+  <meta name="description" content="We synchronize clocks across servers and build tools to trace delays and debug distributed software.">
+  <link rel="stylesheet" href="/css/main.css?v=1797319786">
+  <link rel="modulepreload" href="/js/banner.js?v=1797319786">
+  <script type="module" src="/js/navigation.js?v=1797319786"></script>
+  <link rel="canonical" href="https://nsl.usc.edu/research/distributed/">
+  <link rel="icon" type="image/png" href="/images/logopic/nsl_logo_3_Raj.png">
+  
+</head>
+
+  <body class="wrap">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+  <a class="identity" href="/">
+    <b>USC</b><span>Networked Systems Lab</span>
+  </a>
+  <nav aria-label="Primary">
+    
+    
+    
+      <a href="/" aria-current="location">Research<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/people/">People<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/publications/">Publications<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/news/">News<span class="marker" aria-hidden="true"></span></a>
+    
+  </nav>
+</header>
+
+    <main id="main" tabindex="-1">
+<nav class="directory" aria-label="Research areas">
+  <a class="back-link back-research" href="/"><span>Back<span> to all research</span></span></a>
+  <div>
+    
+      <a href="/research/networking/">Networking<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/research/systems/">Cloud &amp; AI Systems<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/research/distributed/" aria-current="page">Distributed Systems<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/research/mobile/">Mobile &amp; Immersive Computing<span class="marker" aria-hidden="true"></span></a>
+    
+  </div>
+</nav>
+<div class="program">
+  <div class="lead">
+    <h1>Distributed Systems</h1>
+    <p class="area-summary">We synchronize clocks across servers and build tools to trace delays and debug distributed software.</p>
+    <svg viewbox="0 0 240 130" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Four process timelines, with the causal path of a request in cardinal. -->
+  <path d="M8 14H232M8 48H232M8 82H232M8 116H232"></path>
+  <path class="accent" d="M30 48 64 14H106L140 48H210M30 48 54 82H78L112 116H152L176 82 210 48"></path>
+  <g fill="white" stroke-width="2">
+    <circle cx="64" cy="14" r="5"></circle>
+    <circle cx="106" cy="14" r="5"></circle>
+    <circle cx="140" cy="48" r="5"></circle>
+    <circle cx="54" cy="82" r="5"></circle>
+    <circle cx="78" cy="82" r="5"></circle>
+    <circle cx="176" cy="82" r="5"></circle>
+    <circle cx="112" cy="116" r="5"></circle>
+    <circle cx="152" cy="116" r="5"></circle>
+  </g>
+  <g stroke="var(--cardinal)" fill="white" stroke-width="2.5">
+    <circle cx="30" cy="48" r="8"></circle>
+    <circle cx="210" cy="48" r="8"></circle>
+  </g>
+  <g fill="var(--cardinal)" stroke="none">
+    <circle cx="30" cy="48" r="4"></circle>
+    <circle cx="210" cy="48" r="4"></circle>
+  </g>
+</svg>
+
+  </div>
+  <div>
+    
+
+    
+      <section class="topic">
+        <h2>Distributed debugging</h2>
+        <p>We build tools for stepping through code across machines and benchmarks for testing whether AI agents can diagnose distributed bugs.</p>
+
+        
+          <div class="topic-papers">
+            <h3>Related papers</h3>
+            
+              <ol class="bibliography"><li>
+<a class="work" href="https://arxiv.org/abs/2608.14863" target="_blank" rel="noopener noreferrer">
+  <span class="venue">NeurIPS <span>2026</span></span>
+  <span>DDBench: A Benchmark for Agentic Debugging on Distributed Systems</span>
+</a>
+</li></ol>
+            
+              <ol class="bibliography"><li>
+<a class="work" href="https://dl.acm.org/doi/10.1145/3830418.3843853" target="_blank" rel="noopener noreferrer">
+  <span class="venue">SOSP <span>2026</span></span>
+  <span>DDB: Source-Level Interactive Debugging for Distributed Applications</span>
+</a>
+</li></ol>
+            
+          </div>
+        
+      </section>
+    
+      <section class="topic">
+        <h2>Clock synchronization</h2>
+        <p>We study how servers can agree on the time closely enough to compare events across a datacenter.</p>
+
+        
+          <div class="topic-papers">
+            <h3>Related paper</h3>
+            
+              <ol class="bibliography"><li>
+<a class="work" href="https://doi.org/10.1145/3718958.3750502" target="_blank" rel="noopener noreferrer">
+  <span class="venue">SIGCOMM <span>2025</span></span>
+  <span>Firefly: Scalable, Ultra-Accurate Clock Synchronization
+		  for Datacenters</span>
+</a>
+</li></ol>
+            
+          </div>
+        
+      </section>
+    
+      <section class="topic">
+        <h2>Performance diagnosis</h2>
+        <p>We trace delays in datacenter applications to understand why individual requests take longer than expected.</p>
+
+        
+          <div class="topic-papers">
+            <h3>Related paper</h3>
+            
+              <ol class="bibliography"><li>
+<a class="work" href="https://www.usenix.org/conference/nsdi24/presentation/cho" target="_blank" rel="noopener noreferrer">
+  <span class="venue">NSDI <span>2024</span></span>
+  <span>LDB: An Efficient Latency Debugging Tool for Datacenter Applications</span>
+</a>
+</li></ol>
+            
+          </div>
+        
+      </section>
+    
+    <a class="ref" href="/publications/">Full publication archive</a>
+  </div>
+</div>
+</main>
+    <footer>
+  <a href="https://www.cs.usc.edu/" target="_blank" rel="noopener noreferrer">USC Viterbi · Department of Computer Science</a>
+  <a href="https://maps.app.goo.gl/Lewwi39ERreKH5NEA" target="_blank" rel="noopener noreferrer">Ginsburg Hall, 1031 Downey Way, Los Angeles, CA 90089</a>
+</footer>
+
+    <dialog class="abstract-dialog" aria-labelledby="abstract-label abstract-title" closedby="any">
+      <form method="dialog">
+        <span id="abstract-label">Abstract</span>
+        <button type="submit" autofocus>Close</button>
+      </form>
+      <div tabindex="0">
+        <h2 id="abstract-title"></h2>
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>

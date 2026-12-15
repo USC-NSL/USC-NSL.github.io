@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicular Sensing · USC NSL</title>
+  <meta name="description" content="NSL Lab -- Research">
+  <link rel="stylesheet" href="/css/main.css?v=1797319786">
+  <link rel="modulepreload" href="/js/banner.js?v=1797319786">
+  <script type="module" src="/js/navigation.js?v=1797319786"></script>
+  <link rel="canonical" href="https://nsl.usc.edu/projects/vehicular-sensing/">
+  <link rel="icon" type="image/png" href="/images/logopic/nsl_logo_3_Raj.png">
+  
+</head>
+
+  <body class="wrap">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+  <a class="identity" href="/">
+    <b>USC</b><span>Networked Systems Lab</span>
+  </a>
+  <nav aria-label="Primary">
+    
+    
+    
+      <a href="/" aria-current="location">Research<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/people/">People<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/publications/">Publications<span class="marker" aria-hidden="true"></span></a>
+    
+      <a href="/news/">News<span class="marker" aria-hidden="true"></span></a>
+    
+  </nav>
+</header>
+
+    <main id="main" tabindex="-1">
+  <div class="program detail">
+    <div class="lead">
+      <a class="back-link" href="/">Back to research</a>
+      <h1>Vehicular Sensing</h1>
+    </div>
+    <div class="prose">
+<p>Vehicles today have several hundred sensors that are used to monitor vehicular subsystems. Such monitoring can track the health of these subsystems and can also be used to control vehicular behavior. In this project, funded by the National Science Foundation and General Motors, we explored ways in which these sensors could be used to improve vehicular safety, comfort, and performance. Many of the sensors can be accessed through a diagnostic interface using proprietary protocols, so to conduct our research, we partnered with a major car company to obtain access to these sensors.</p>
+
+<p>One outcome of our research was a suite of algorithms that are used on-board sensors to improve the positioning of the vehicle. Because GPS can be inaccurate in downtown areas, we developed techniques to use onboard sensors to obtain positioning with enough accuracy to locate the vehicle within a given lane. These techniques combine GPS readings with map information, but also use vehicular sensors to determine whether a vehicle traverses a speed bump, or turns right or left, or comes to stop at a signal, then uses these determinations to learn positional corrections. These positional corrections leverage the wisdom of the crowds: if multiple cars stop at the same light, then the average of their positional readings is likely to be more accurate.</p>
+
+<p>A second outcome of the research built upon this idea and developed a collection of crowd-sourcing algorithms that use onboard sensors to determine driving behavior or various aspects of the environment. Because vehicles have hundreds of sensors, if drivers would share their sensor readings (in much the same way that drivers today share information on apps like Waze), we hypothesized that we could determine various aspects of the environment such as: stop signs, road curvature, road grade, and pothole positions. We developed sensor processing and aggregation algorithms and demonstrated that these algorithms could reliably detect these environmental features.</p>
+
+<p>Our most recent outcome explored a novel capability that we call Augmented Vehicular Reality (AVR). Today, and in the foreseeable future, vehicles will have “3D sensors” like LiDAR and stereo cameras. Autonomous vehicles and driver assist systems rely on these sensors. These sensors can perceive depth, but their view is limited by obstacles. AVR enables a vehicle to obtain, using wireless communication, readings from other sensors, so that the vehicle can effectively “see through” obstacles. This capability can greatly increase the safety of autonomous driving, enabling a vehicle to plan its path more effectively. The code for AVR is publicly available (<a href="https://github.com/USC-NSL/AugmentedVehicularReality" target="_blank" rel="noopener noreferrer">https://github.com/USC-NSL/AugmentedVehicularReality</a>).</p>
+
+<p>Concretely, these outcomes have resulted in two patents, several publications, and we have transitioned code to industry.</p>
+
+<h2 id="publications">Publications</h2>
+
+<div class="publications">
+
+  <ol class="bibliography">
+<li>
+<div id="Qiu18b" class="paper">
+  <div class="venue">
+    TVT
+    <span>2018</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="https://doi.org/10.1109/TVT.2017.2771623" target="_blank" rel="noopener noreferrer">Towards Robust Vehicular Context Sensing</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>H Qiu,</span>
+      
+        <span>J Chen,</span>
+      
+        <span>S Jain,</span>
+      
+        <span>Y Jiang,</span>
+      
+        <span>M McCartney,</span>
+      
+        <span>G Kar,</span>
+      
+        <span>F Bai,</span>
+      
+        <span>D K Grimm,</span>
+      
+        <span>M Gruteser,</span>
+      
+        <span>R Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">IEEE Transactions on Vehicular Technology</p>
+      <div class="links">
+        
+        <a href="https://doi.org/10.1109/TVT.2017.2771623" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="avr-mobisys" class="paper">
+  <div class="venue">
+    Mobisys
+    <span>2018</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="http://doi.acm.org/10.1145/3210240.3210319" target="_blank" rel="noopener noreferrer">AVR: Augmented Vehicular Reality</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Hang Qiu,</span>
+      
+        <span>Fawad Ahmad,</span>
+      
+        <span>Fan Bai,</span>
+      
+        <span>Marco Gruteser,</span>
+      
+        <span>Ramesh Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">Proceedings of the 16th Annual International Conference on Mobile Systems, Applications, and Services (Mobisys)</p>
+      <div class="links">
+        
+        <a href="http://doi.acm.org/10.1145/3210240.3210319" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+          <details>
+            <summary>Abstract</summary>
+            <div>
+              <p class="abstract"><span aria-hidden="true">Abstract</span> Autonomous vehicle prototypes today come with line-of-sight depth perception sensors like 3D cameras. These 3D sensors are used for improving vehicular safety in autonomous driving, but have fundamentally limited visibility due to occlusions, sensing range, and extreme weather and lighting conditions. To improve visibility and performance, we explore a capability called Augmented Vehicular Reality (AVR). AVR broadens the vehicle’s visual horizon by enabling it to wirelessly share visual information with other nearby vehicles. We show that AVR is feasible using off-the-shelf wireless technologies, and it can qualitatively change the decisions made by autonomous vehicle path planning algorithms. Our AVR prototype achieves positioning accuracies that are within a few percentages of car lengths and lane widths, and it is optimized to process frames at 30fps.</p>
+            </div>
+          </details>
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="avr-hotmobile" class="paper">
+  <div class="venue">
+    HotMobile
+    <span>2017</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="http://doi.acm.org/10.1145/3032970.3032976" target="_blank" rel="noopener noreferrer">Augmented Vehicular Reality: Enabling Extended Vision for Future Vehicles</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Hang Qiu,</span>
+      
+        <span>Fawad Ahmad,</span>
+      
+        <span>Ramesh Govindan,</span>
+      
+        <span>Marco Gruteser,</span>
+      
+        <span>Gorkem Kar Fan Bai</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">the 18th Workshop on Mobile Computing Systems and Applications (HotMobile 2017)</p>
+      <div class="links">
+        
+        <a href="http://doi.acm.org/10.1145/3032970.3032976" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+          <details>
+            <summary>Abstract</summary>
+            <div>
+              <p class="abstract"><span aria-hidden="true">Abstract</span> Like today’s autonomous vehicle prototypes, vehicles in the future will have rich sensors to map and identify objects in the environment. For example, many autonomous vehicle prototypes today come with line-of-sight depth perception sensors like 3D cameras. These cameras are used for improving vehicular safety in autonomous driving, but have fundamentally limited visibility due to occlusions, sensing range, and extreme weather and lighting conditions. To improve visibility and performance, not just for autonomous vehicles but for other Advanced Driving Assistance Systems (ADAS), we explore a capability called Augmented Vehicular Reality (AVR). AVR broadens the vehicle’s visual horizon by enabling it to share visual information with other nearby vehicles, but requires careful techniques to align coordinate frames of reference, and to detect dynamic objects. Preliminary evaluations hint at the feasibility of AVR and also highlight research challenges in achieving AVR’s potential to improve autonomous vehicles and ADAS.</p>
+            </div>
+          </details>
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="Kar17a" class="paper">
+  <div class="venue">
+    SEC
+    <span>2017</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="http://doi.acm.org/10.1145/3132211.3134461" target="_blank" rel="noopener noreferrer">Real-time Traffic Estimation at Vehicular Edge Nodes</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Gorkem Kar,</span>
+      
+        <span>Shubham Jain,</span>
+      
+        <span>Marco Gruteser,</span>
+      
+        <span>Fan Bai,</span>
+      
+        <span>Ramesh Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">Proceedings of the Second ACM/IEEE Symposium on Edge Computing</p>
+      <div class="links">
+        
+        <a href="http://doi.acm.org/10.1145/3132211.3134461" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="Kar17b" class="paper">
+  <div class="venue">
+    SEC
+    <span>2017</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="http://doi.acm.org/10.1145/3132211.3134462" target="_blank" rel="noopener noreferrer">PredriveID: Pre-trip Driver Identification from In-vehicle Data</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Gorkem Kar,</span>
+      
+        <span>Shubham Jain,</span>
+      
+        <span>Marco Gruteser,</span>
+      
+        <span>Jinzhu Chen,</span>
+      
+        <span>Fan Bai,</span>
+      
+        <span>Ramesh Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">Proceedings of the Second ACM/IEEE Symposium on Edge Computing</p>
+      <div class="links">
+        
+        <a href="http://doi.acm.org/10.1145/3132211.3134462" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="Jiang15a" class="paper">
+  <div class="venue">
+    SenSys
+    <span>2015</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="https://dl.acm.org/doi/abs/10.1145/2809695.2809725" target="_blank" rel="noopener noreferrer">CARLOC: Precisely Tracking Automobile Position</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Yurong Jiang,</span>
+      
+        <span>Hang Qiu,</span>
+      
+        <span>Matthew McCartney,</span>
+      
+        <span>Gaurav Sukhatme,</span>
+      
+        <span>Marco Gruteser,</span>
+      
+        <span>Fan Bai,</span>
+      
+        <span>Donald Grimm,</span>
+      
+        <span>Ramesh Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">Proceedings of the 13th ACM Conference on Embedded Networked Sensor Systems (SenSys)</p>
+      <div class="links">
+        
+        <a href="https://dl.acm.org/doi/abs/10.1145/2809695.2809725" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div id="Jiang14a" class="paper">
+  <div class="venue">
+    SenSys
+    <span>2014</span>
+  </div>
+  <div>
+    <h3>
+      
+        <a href="https://dl.acm.org/doi/abs/10.1145/2668332.2668350" target="_blank" rel="noopener noreferrer">CarLog: A Platform for Flexible and Efficient Automotive Sensing</a>
+      
+    </h3>
+    <p class="authors">
+      
+        <span>Yurong Jiang,</span>
+      
+        <span>Hang Qiu,</span>
+      
+        <span>Matthew McCartney,</span>
+      
+        <span>William G J Halfond,</span>
+      
+        <span>Fan Bai,</span>
+      
+        <span>Donald Grimm,</span>
+      
+        <span>Ramesh Govindan</span>
+      
+    </p>
+    
+      
+      <p class="publication-info">Proceedings of the 12th ACM Conference on Embedded Networked Sensor Systems (SenSys’14)</p>
+      <div class="links">
+        
+        <a href="https://dl.acm.org/doi/abs/10.1145/2668332.2668350" target="_blank" rel="noopener noreferrer">Link</a>
+        
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+        
+        
+      </div>
+    
+  </div>
+</div>
+</li>
+</ol>
+
+  <!-- Queries can be combined using && or || operators
+-q @*[project=vehicular-sensing || project=vsensing] -->
+
+</div>
+
+<h2 id="patents">Patents</h2>
+
+<ol>
+<li>US Patent App. 15/903,616: <em>Crowd-sensed point cloud map</em>, Fawad Ahmad, Hang Qiu, Fan Bai, and Ramesh Govindan.</li>
+
+<li>US Patent No. 17/041026: <em>Method and Apparatus of Networked Scene Rendering and Augmentation in Vehicular Environments in Autonomous Driving Systems</em>, Hang Qiu, Ramesh Govindan, Marco Gruteser, and Fan Bai.</li>
+</ol>
+</div>
+  </div>
+
+</main>
+    <footer>
+  <a href="https://www.cs.usc.edu/" target="_blank" rel="noopener noreferrer">USC Viterbi · Department of Computer Science</a>
+  <a href="https://maps.app.goo.gl/Lewwi39ERreKH5NEA" target="_blank" rel="noopener noreferrer">Ginsburg Hall, 1031 Downey Way, Los Angeles, CA 90089</a>
+</footer>
+
+    <dialog class="abstract-dialog" aria-labelledby="abstract-label abstract-title" closedby="any">
+      <form method="dialog">
+        <span id="abstract-label">Abstract</span>
+        <button type="submit" autofocus>Close</button>
+      </form>
+      <div tabindex="0">
+        <h2 id="abstract-title"></h2>
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>

@@ -1,7 +1,0 @@
-{% assign count = include.limit | default: site.data.news.size %}
-{% for item in site.data.news limit:count %}
-  <article>
-    <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%d %b %Y" }}</time>
-    {{ item.headline | markdownify }}
-  </article>
-{% endfor %}

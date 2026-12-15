@@ -1,6 +1,4 @@
----
----
-import { startCover } from "./banner.js?v={{ site.time | date: '%s' }}"
+import { startCover } from "./banner.js?v=1797319786"
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)')
 const abstractDialog = document.querySelector('.abstract-dialog')
